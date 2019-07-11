@@ -62,5 +62,9 @@ public static class MyGlobalVariables
         public static string RawResponse;
     }
 ```
+>![] (https://cdn4.iconfinder.com/data/icons/small-n-flat/24/star-512.png | width=100)
+ _**Note for Staging Environment**_ _At the time of this writing, staging is supported only within UAE so if you are outside and need to develop, you either need a VPN with UAE server or a remote computer setup in a UAE office._
+
+
 
 
